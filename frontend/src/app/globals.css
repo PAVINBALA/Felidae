@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 0, 0, 0;
+  --background-end-rgb: 0, 0, 0;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+  /* Hide the scrollbar globally Using scrollbar-width: none and overflow-x: hidden. */
+  scrollbar-width: none;
+  overflow-x: hidden;
+  cursor: none; /* Replaced by custom cursor */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Global text selection styles */
+::selection {
+  background-color: #D4A017;
+  color: #000000;
+}
+
+/* Utility to ensure text inside link/buttons uses custom cursor too if needed */
+a, button {
+  cursor: none !important;
+}
+
+/* Base typographies if necessary */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-cormorant), serif;
+}
+
+.font-cormorant {
+  font-family: var(--font-cormorant), serif;
+}
+
+.font-space-mono {
+  font-family: var(--font-space-mono), monospace;
+}
